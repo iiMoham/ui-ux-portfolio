@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- Arabic is the default. English lives beside it in data-en, and the menu switches between them. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>محمد الصالح | تصميم واجهات وتجربة المستخدم</title>
+<meta name="description" content="معرض أعمال محمد الصالح في تصميم واجهات وتجربة المستخدم: مشاريع مختارة ونبذة ووسائل التواصل.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="محمد الصالح | تصميم واجهات وتجربة المستخدم">
+<meta property="og:description" content="مشاريع مختارة في تصميم الواجهات وتجربة المستخدم.">
+<link rel="icon" href="favicon.svg?v=c8ad9dd0" type="image/svg+xml">
+<link rel="preload" href="fonts/thmanyahserifdisplay-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=58d6f90e">
+<script>
+  (function (root) {
+    root.classList.add('js');
+    var lang = new URLSearchParams(location.search).get('lang');
+    try { lang = lang || localStorage.getItem('lang'); } catch (e) {}
+    if (lang === 'en') { root.lang = 'en'; root.dir = 'ltr'; }
+  })(document.documentElement);
+</script>
+</head>
+<body>
+<a class="skip" href="#work" data-en="Skip to the work">انتقل إلى الأعمال</a>
+
+<header class="bar">
+  <a class="mark" href="#top" aria-label="محمد الصالح، أعلى الصفحة" data-en-label="Mohammed Alsaleh, back to top"><svg class="logo" viewBox="0 0 106 106" aria-hidden="true"><rect width="106" height="106" rx="26" fill="#ff4b2b"/><g transform="translate(7.6 7) scale(.84)" fill="none" stroke="#fff" stroke-width="15"><path class="logo__a" pathLength="1" d="M96 60C74 60 40 58 40 36C40 22 50 13 62 13"/><path class="logo__b" pathLength="1" d="M61 13H62C76 13 84 24 81 37C76 56 52 56 36 55C22 54 16 62 16 74V96" stroke="#ff4b2b" stroke-width="24"/><path class="logo__b" pathLength="1" d="M61 13H62C76 13 84 24 81 37C76 56 52 56 36 55C22 54 16 62 16 74V96"/></g></svg></a>
+  <nav aria-label="القائمة الرئيسية" data-en-label="Main">
+    <a class="link" href="#work" data-en="Work">الأعمال</a>
+    <a class="link" href="#about" data-en="About">نبذة</a>
+    <a class="link" href="#contact" data-en="Contact">تواصل</a>
+    <button class="lang" id="lang" type="button" hidden></button>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- The red line. journey.js draws it from the name down to the last button -->
+  <svg class="line" id="line" aria-hidden="true"></svg>
+  <div class="dot" id="dot" aria-hidden="true"><i></i><span id="tag"></span></div>
+
+  <!-- The start: the name, and a question the visitor may answer -->
+  <section class="open" id="open" aria-label="مقدمة" data-en-label="Introduction">
+    <h1 class="name">
+      <span class="sr-only" id="name-small" data-en="Mohammed Alsaleh">محمد الصالح</span>
+      <span class="name__big" id="name-big" aria-hidden="true"><span></span><span></span><svg class="lens" id="lens"></svg></span>
+    </h1>
+    <div class="open__foot" id="open-foot">
+      <p class="open__say" data-en="I design apps that are clear and easy to use, from the first idea to the last button.">أصمّم تطبيقات واضحة وسهلة الاستخدام، من أول فكرة إلى آخر زر.</p>
+      <form class="ask" id="open-form">
+        <label for="idea" data-en="What’s your idea?">ما فكرتك؟</label>
+        <div class="ask__row">
+          <input id="idea" type="text" maxlength="60" autocomplete="off" enterkeyhint="go" dir="auto">
+          <button class="button" type="submit" data-en="Start the journey">ابدأ الرحلة</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <h2 class="head" id="work-title" data-reveal data-en="Work">الأعمال</h2>
+    <div class="work__list" id="work-list">
+      <noscript><p>تحتاج المشاريع إلى تفعيل JavaScript لتظهر. ويمكن طلبها عبر البريد <a href="mailto:alsalehmohammed620@gmail.com">alsalehmohammed620@gmail.com</a>.</p></noscript>
+    </div>
+  </section>
+
+  <!-- About: one screen that grows with the scroll, from phone to desktop, and the button to press is clear at every size -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="about__text">
+      <h2 class="about__title" id="about-title" data-reveal data-en="Good design explains itself">التصميم الجيد لا يحتاج إلى شرح</h2>
+      <p data-reveal data-en="I’m Mohammed Alsaleh. I design app interfaces and the experience of using them. I want people to get where they’re going without stopping to ask: where do I tap?">أنا محمد الصالح. أصمّم واجهات التطبيقات وتجربة استخدامها. يهمّني أن يصل الناس إلى ما يريدون، دون أن يتوقفوا ليسألوا: أين أضغط؟</p>
+    </div>
+    <div class="grow" id="grow" data-ui aria-hidden="true">
+      <div class="grow__screen">
+        <i class="grow__photo"></i><i class="grow__more"></i><i class="grow__more"></i>
+        <b class="grow__button" data-en="Start">ابدأ</b>
+        <p class="grow__ask"><span data-en="Where do">أين</span><br><span data-en="I tap?">أضغط؟</span></p>
+        <span class="grow__size" dir="ltr"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- The end: the line draws one more app, the visitor's own -->
+  <section class="end" aria-labelledby="end-title">
+    <div class="end__road" id="end">
+      <span class="end__anchor" id="contact"></span>
+      <div class="end__pin" id="end-pin">
+        <svg class="line line--ride" aria-hidden="true"><path id="end-line"/></svg>
+        <div class="end__text">
+          <h2 class="end__title" id="end-title">المشروع القادم لك</h2>
+          <p id="end-text">اكتب فكرتك في الشاشة، وسنكملها معًا.</p>
+        </div>
+        <div class="phone" id="phone" data-ui>
+          <svg class="phone__sketch" id="phone-sketch" viewBox="0 0 300 600" aria-hidden="true"></svg>
+          <textarea class="phone__idea" id="phone-idea" rows="2" maxlength="60" dir="auto" aria-label="فكرتك" data-en-label="Your idea"></textarea>
+          <a class="phone__last" id="last" href="mailto:alsalehmohammed620@gmail.com" data-en="Let’s finish it together">لنكمله معًا</a>
+        </div>
+      </div>
+    </div>
+    <!-- The red line ends as a whole red field -->
+    <div class="reach">
+      <h3 class="reach__title" data-reveal data-en="Or write to me directly">أو راسلني مباشرة</h3>
+      <a class="reach__mail" data-reveal href="mailto:alsalehmohammed620@gmail.com"><bdi dir="ltr">alsalehmohammed620@gmail.com</bdi></a>
+      <div class="reach__actions" data-reveal>
+        <button class="button button--ink" id="copy" type="button" hidden data-en="Copy email">نسخ البريد</button>
+        <a class="button button--ink" href="https://www.linkedin.com/in/mohammed-alsaleh-326496318/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="sr-only" id="copy-status" role="status"></p>
+      <p class="reach__name" aria-hidden="true" data-en="Mohammed Alsaleh">محمد الصالح</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><bdi>© <span id="year">2026</span> <span data-en="Mohammed Alsaleh">محمد الصالح</span></bdi></p>
+  <a class="link" href="#top" data-en="Back to top">العودة إلى الأعلى</a>
+</footer>
+
+<!-- Opens when a project with images is chosen -->
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer__bar">
+    <button class="button" id="viewer-close" type="button" data-en="Close">إغلاق</button>
+  </div>
+  <div class="viewer__body" id="viewer-body"></div>
+</dialog>
+
+<script src="projects.js?v=2b904c29"></script>
+<script src="main.js?v=9fa03ebf"></script>
+<script src="making-data.js?v=0dcac3e2"></script>
+<script src="names.js?v=18214573"></script>
+<script src="making.js?v=4c37326a"></script>
+<script src="journey.js?v=7505ae59"></script>
+</body>
+</html>
